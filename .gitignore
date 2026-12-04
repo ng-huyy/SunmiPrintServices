@@ -76,3 +76,5 @@ lint/tmp/
 /gradle
 /.gradle
 /gradlew.bat
+/gradlew
+*.iml
