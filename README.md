@@ -1,5 +1,11 @@
 SunmiPrinterService
 ==========
+> [!WARNING]
+> **Gradle 8.7.x** must be installed and configured in advance.
+>
+> To keep the project clean, we intentionally exclude the Gradle Wrapper files.
+
+
 We will continue developing and upgrading the project to meet the following standards:
 
 - Always remain responsive and operational when the device starts up.
